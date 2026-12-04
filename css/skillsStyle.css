@@ -23,7 +23,7 @@ h3,
 li,
 ul,
 button[text],
-a[text],
+a,
 p{
     font-family: "CustomMono", monospace;
     color: #33FF33 ;
@@ -269,8 +269,10 @@ hr{
   gap: 0.75rem;
 }
 .footerLinks a {
-  color: inherit;
+  color: #33FF33;
+  font-family: "CustomMono", monospace;
 }
+
 @media (max-width: 800px) {
   .terminalLayout {
     grid-template-columns: 1fr;
