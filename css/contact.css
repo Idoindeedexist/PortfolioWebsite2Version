@@ -1,17 +1,18 @@
 @font-face {
-  font-family: "CustomMono"; 
-  src: url("CustomMono-Regular.woff2") format("woff2"),
-       url("CustomMono-Regular.woff") format("woff");
+  font-family: "CustomMono";
+  src:
+    url("CustomMono-Regular.woff2") format("woff2"),
+    url("CustomMono-Regular.woff") format("woff");
   font-weight: normal;
   font-style: normal;
   font-display: swap;
 }
 :root {
-  --terminalColor: #1C3315;
+  --terminalColor: #1c3315;
   --screenBg: #021a0c;
 }
-h1, 
-h2, 
+h1,
+h2,
 h3,
 .menuCursor,
 .menuText,
@@ -23,19 +24,19 @@ li,
 ul,
 button,
 a,
-p{
-    font-family: "CustomMono", monospace;
-    color: #33FF33 ;
+p {
+  font-family: "CustomMono", monospace;
+  color: #33ff33;
 }
 #prevTrack,
 #nextTrack,
-#musicButton{
-    color: #33FF33 ;
-    background-color: var(--terminalColor);
+#musicButton {
+  color: #33ff33;
+  background-color: var(--terminalColor);
 }
-hr{
-    height: 2px;
-    background-color: #33FF33; 
+hr {
+  height: 2px;
+  background-color: #33ff33;
 }
 #mainScreen {
   position: relative;
@@ -90,7 +91,6 @@ hr{
 }
 .menuPanel,
 .panel {
-  
   padding: 0.75rem 1rem;
   min-width: 0;
   margin: 0;
@@ -154,12 +154,12 @@ hr{
   flex-wrap: wrap;
   gap: 0.5rem;
   margin-bottom: 0.6rem;
-  color:#33FF33;
+  color: #33ff33;
 }
 .tabButton {
   background: transparent;
   color: inherit;
-  border: 2px solid #33FF33;
+  border: 2px solid #33ff33;
   font: inherit;
   padding: 0.1rem 0.6rem;
   cursor: pointer;
@@ -181,15 +181,15 @@ hr{
   padding: 0;
 }
 .skillList li {
-  border: 2px solid #33FF33;
+  border: 2px solid #33ff33;
   padding: 0.1rem 0.6rem;
 }
 .terminalButton {
   display: inline-block;
   margin-top: 0.5rem;
-  border: 2px solid #33FF33;
+  border: 2px solid #33ff33;
+  background-color: #021a0c;
   padding: 0.25rem 0.8rem;
-  color: inherit;
   text-decoration: none;
   transition:
     background-color 0.2s,
@@ -219,7 +219,7 @@ hr{
   flex-wrap: wrap;
   gap: 0.5rem;
   min-height: 2.5rem;
-  border: 2px solid #33FF33;
+  border: 2px solid #33ff33;
   padding: 0.5rem 1rem;
   overflow-wrap: anywhere;
 }
@@ -230,11 +230,31 @@ hr{
   background: var(--terminalColor);
   animation: cursorBlink 1s steps(1) infinite;
 }
-@keyframes cursorBlink {
-  50% {
-    opacity: 0;
-  }
+#contactForm {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
 }
+
+#contactForm input,
+#contactForm textarea {
+  font-family: "CustomMono", monospace;
+  color: #33ff33;
+  background: #021a0c;
+  border: 2px solid #33ff33;
+  padding: 0.4rem;
+}
+
+#contactForm ::placeholder {
+  color: #1f9e1f;
+}
+
+.errorMsg {
+  color: #ffb000;
+  font-family: "CustomMono", monospace;
+  min-height: 1.2em;
+}
+
 .footerBar {
   display: flex;
   flex-wrap: wrap;
@@ -246,7 +266,7 @@ hr{
   margin: 0;
 }
 .footerLinks a {
-  color: #33FF33;
+  color: #33ff33;
   font-family: "CustomMono", monospace;
 }
 .footerLinks {
@@ -254,7 +274,11 @@ hr{
   flex-wrap: wrap;
   gap: 0.75rem;
 }
-
+@keyframes cursorBlink {
+  50% {
+    opacity: 0;
+  }
+}
 @media (max-width: 800px) {
   .terminalLayout {
     grid-template-columns: 1fr;

@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Xander Myers | About Me</title>
+    <title>Xander Myers | Contact</title>
     <link rel="stylesheet" href="css/contact.css" />
 </head>
 
@@ -36,59 +36,58 @@
 
             <main class="terminalLayout">
                 <article class="terminalMenu menuPanel">
-                    <div class="tabBar" role="group" aria-label="Home information">
-                        <button type="button" class="tabButton" data-pane="paneView" aria-pressed="true">
-                            VIEW CONTACTS
-                        </button>
-
-                        <button type="button" class="tabButton" data-pane="paneContact" aria-pressed="false">
-                            CONTACTS ME
-                        </button>
-
-                        <div id="paneView">
-                            <h2>Xander Myers Contact</h2>
-                            <ul class="educationList">
-                                <p>Full Name: Xander Christian Scott Myers</p>
-                                <p>Professional Email: xm045199@gmail.com</p>
-
-                                <nav class="terminalMenu" id="terminalMenu" aria-label="Portfolio menu">
-                                    <a class="menuOption" href="https://github.com/Idoindeedexist"
-                                        data-message="LOADING INDEX...">
-                                        <span class="menuCursor">&gt;</span>
-                                        <span class="menuText">GitHub Profile: (IDoIndeedExist(XanderM)-tech)</span>
-                                    </a>
-                                    <a class="menuOption" href="https://www.linkedin.com/in/xander-myers-51288a429/"
-                                        data-message="LOADING INDEX...">
-                                        <span class="menuCursor">&gt;</span>
-                                        <span class="menuText">LinkedIn Profile: (Xander Myers)</span>
-                                    </a>
-                                </nav>
-
-                            </ul>
-                        </div>
-
-                        <div id="paneContact" hidden>
-                            <h2>CONTACT ME</h2>
-                            <section id="paneInformation">
-                                <input type="text" id="conName" placeholder="Name" required>
-                                <input type="email" id="conEmail" required>
-                                <input type="text" id="conSubject" placeholder="Subject" required></textarea>
-                                <textarea id="conMessage" placeholder="Message" required></textarea>
-                                <button type="submit" onclick="fillContactForm()">SUBMIT</button>
-                            </section>
-                            <p id="conMsg" class="message"></p>
-                        </div>
+                    <div class="tabBar" role="group" aria-label="Contact information">
+                        <button type="button" class="tabButton" data-pane="paneView" aria-pressed="true">VIEW
+                            CONTACTS</button>
+                        <button type="button" class="tabButton" data-pane="paneContact" aria-pressed="false">CONTACT
+                            ME</button>
                     </div>
 
+                    <div id="paneView">
+                        <h2>XANDER MYERS CONTACT</h2>
+                        <p>Full Name: Xander Christian Scott Myers</p>
+                        <p>Professional Email: xm045199@gmail.com</p>
+
+                        <nav aria-label="Social links">
+                            <a class="menuOption" href="https://github.com/Idoindeedexist" target="_blank"
+                                rel="noopener">
+                                <span class="menuCursor">&gt;</span>
+                                <span class="menuText">GitHub: Idoindeedexist</span>
+                            </a>
+                            <a class="menuOption" href="https://www.linkedin.com/in/xander-myers-51288a429/"
+                                target="_blank" rel="noopener">
+                                <span class="menuCursor">&gt;</span>
+                                <span class="menuText">LinkedIn: Xander Myers</span>
+                            </a>
+                        </nav>
+                    </div>
+
+                    <div id="paneContact" hidden>
+                        <h2>CONTACT ME</h2>
+                        <form id="contactForm" novalidate>
+                            <input type="text" id="conName" placeholder="Full Name" aria-label="Full Name" required>
+                            <span class="errorMsg" id="conNameError"></span>
+
+                            <input type="email" id="conEmail" placeholder="Email Address" aria-label="Email Address" required>
+                            <span class="errorMsg" id="conEmailError"></span>
+
+                            <input type="text" id="conSubject" placeholder="Subject" aria-label="Subject" required>
+                            <span class="errorMsg" id="conSubjectError"></span>
+
+                            <textarea id="conMessage" rows="5" placeholder="Message" aria-label="Message" required></textarea>
+                            <span class="errorMsg" id="conMessageError"></span>
+
+                            <button type="submit" class="terminalButton">SUBMIT</button>
+                            <p id="conMsg" class="message" role="status"></p>
+                        </form>
+                    </div>
 
                     <nav class="terminalMenu" id="terminalMenu" aria-label="Portfolio menu">
-
                         <a class="menuOption" href="index.html" data-message="LOADING INDEX...">
                             <span class="menuCursor">&gt;</span>
-                            <span class="menuText">Index</span>
+                            <span class="menuText">Home</span>
                         </a>
                     </nav>
-
                 </article>
 
                 <figure class="panel gifPanel">
@@ -143,6 +142,7 @@
     </section>
     </div>
     <script src="js/main.js"></script>
+    <script src="js/contact.js"></script>
 </body>
 
 </html>
